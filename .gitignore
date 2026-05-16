@@ -11,6 +11,9 @@ webui/node_modules/
 webui/dist/
 webui/coverage/
 webui/.vite/
+webui_vue/webui_vue/node_modules/
+webui_vue/webui_vue/dist/
+webui_vue.zip
 *.tsbuildinfo
 
 # Python bytecode & caches

@@ -180,6 +180,7 @@ class AgentLoop:
         context_window_tokens: int | None = None,
         context_block_limit: int | None = None,
         max_tool_result_chars: int | None = None,
+        max_tokens: int | None = None,
         provider_retry_mode: str = "standard",
         web_config: WebToolsConfig | None = None,
         exec_config: ExecToolConfig | None = None,
@@ -214,6 +215,7 @@ class AgentLoop:
             else defaults.context_window_tokens
         )
         self.context_block_limit = context_block_limit
+        self.max_tokens = max_tokens if max_tokens is not None else 16384
         self.max_tool_result_chars = (
             max_tool_result_chars
             if max_tool_result_chars is not None
@@ -548,6 +550,7 @@ class AgentLoop:
             model=self.model,
             max_iterations=self.max_iterations,
             max_tool_result_chars=self.max_tool_result_chars,
+            max_tokens=self.max_tokens,
             hook=hook,
             error_message="Sorry, I encountered an error calling the AI model.",
             concurrent_tools=True,

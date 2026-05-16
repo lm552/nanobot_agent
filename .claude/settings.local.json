@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx vite *)",
+      "Bash(grep -oP 'sectionComponents[^,;]{0,200}' /d/challenge_bei/webui_vue/dist/assets/index-Bfw3GaDl.js)",
+      "Bash(node -e \"const fs = require\\('fs'\\); const c = fs.readFileSync\\('/d/challenge_bei/webui_vue/dist/assets/index-Bfw3GaDl.js', 'utf-8'\\); const m = c.match\\(/sectionComponents[^;]{0,300}/g\\); console.log\\(m?.slice\\(0,5\\).join\\('\\\\n---\\\\n'\\) || 'no match'\\);\")",
+      "Bash(node *)",
+      "Bash(xxd)",
+      "Bash(python _final_patch.py)"
+    ]
+  }
+}
